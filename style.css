@@ -1,0 +1,109 @@
+@font-face {
+    font-family: "Victorian";
+    src: url("/resources/VictorianDecade.otf") format("opentype");
+}
+
+body {
+    width: 100%;
+    height: auto;
+    background-color: #efe4c8;
+    margin: 0;
+}
+
+.ribbon {
+    height: 30vh;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+#buttonHolder {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+    height: 15vh;
+    padding: 20px 20px 0px;
+    background-color: #efe4c8;
+}
+
+#ribbonDivider {
+    width: 100%;
+    height: 15vh;
+    background-image: url(/resources/ribbon_btm.PNG);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#home {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+#slider {
+    height: 60vh;
+    position: relative;
+}
+
+#topCorner{
+    position: absolute;
+    top: 0;
+    right: 21.5%;
+}
+
+#botCorner{
+    position: absolute;
+    bottom: 0;
+    left: 18.5%;
+    transform: translateY(12%);
+}
+
+#show {
+    position: absolute;
+    bottom: 4%;
+    top: 4%;
+    right: 22.5%;
+    left: 23%;
+    background-color: black;
+}
+
+#name {
+    position: absolute;
+    height: 12%;
+    top: 33%;
+    left: 50%;
+    transform: translateX(-50%);
+    pointer-events: none;
+    filter: invert(11%) sepia(64%) saturate(578%) hue-rotate(347deg) brightness(95%) contrast(93%);
+}
+
+.navButton {
+    overflow: hidden;
+    position: relative;
+}
+
+.navButton img{
+    position: absolute;
+    height: 70%;
+    width: 100%;
+    object-fit: contain;
+    object-position: center;
+    pointer-events: none;
+}
+
+.navButton p{
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translate(-50%, 50%);
+    pointer-events: none;
+    font-family: "Victorian";
+    letter-spacing: 0.07em;
+    color: #38220F;
+}
+
+#cookingHistory {
+    height: 60vh;
+}

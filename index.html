@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receptarium</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="shortcut icon" href="/resources/favicon.png" type="image/x-icon">
+</head>
+<body>
+    <div class="ribbon">
+        <div id="buttonHolder">
+            <div id="addRecipie" class="navButton" onclick="location.href=`/pages/add_recipie.html`">
+                <img src="/resources/dodaj_recept.png" alt="">
+                <p>Dodaj recept</p>
+            </div>
+            <div id="recipies" class="navButton" onclick="location.href=`/pages/recipies.html`">
+                <img src="/resources/recepti.png" alt="">
+                <p>Recepti</p>
+            </div>
+            <div></div>
+            <div id="faq" class="navButton" onclick="location.href=`/pages/faq.html`">
+                <img src="/resources/faq.png" alt="">
+                <p>Cesta pitanja</p>
+            </div>
+            <div id="profile" class="navButton" onclick="location.href=`/pages/profile.html`">
+                <img src="/resources/korisnik.png" alt="">
+                <p>Profil</p>
+            </div>
+        </div>
+        <img src="/resources/logo.png" alt="" id="home" onclick="location.href=`index.html`">
+        <img src="/resources/Receptarium.svg" alt="" id="name">
+        <div class="divider" id="ribbonDivider"> </div>
+    </div>
+    <div id="slider">
+        <div id="show"></div>
+        <img src="/resources/slider_corner_bot.png" alt="" id="botCorner">
+        <img src="/resources/slider_corner_top.png" alt="" id="topCorner">
+    </div>
+    <div id="expiration"> 
+        <p>Danas je 29.08. Vaš sir je 3 dana do isteka roka!</p>
+        <div id="sugested"></div>
+    </div>
+    <div id="cookingHistory"></div>
+    <footer></footer>
+    <script type="module" src="/script.js"></script>
+</body>
+</html>
